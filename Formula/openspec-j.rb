@@ -1,9 +1,9 @@
 class OpenspecJ < Formula
   desc "Japanese localization of OpenSpec for spec-driven development"
   homepage "https://github.com/ayumuwall/OpenSpec-J"
-  url "https://registry.npmjs.org/@ayumuwall/openspec/-/openspec-2.2.0.tgz"
-  version "2.2.0"
-  sha256 "b9a3ca9389202d222a187d15ded131f0d428b38a6657a4238e75852b7da66cf7"
+  url "https://registry.npmjs.org/@ayumuwall/openspec/-/openspec-2.3.0.tgz"
+  version "2.3.0"
+  sha256 "9e16d737f844658a25348c1c4c2910ddf1abc70ed4fba9b370b0a172096f5fbc"
   license "MIT"
 
   depends_on "node"
